@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VISTA Face Recognition System</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        header {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #2c3e50;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #7f8c8d;
+            font-size: 1.1em;
+        }
+
+        .input-section {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+        }
+
+        .input-group {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        input[type="text"] {
+            flex: 1;
+            padding: 15px 20px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 16px;
+            transition: all 0.3s;
+        }
+
+        input[type="text"]:focus {
+            outline: none;
+            border-color: #3498db;
+            box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+        }
+
+        button {
+            padding: 15px 40px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        button:disabled {
+            background: #95a5a6;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .status-section {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            display: none;
+        }
+
+        .status-section.active {
+            display: block;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 30px;
+            background: #ecf0f1;
+            border-radius: 15px;
+            overflow: hidden;
+            margin-bottom: 15px;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+            transition: width 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+        }
+
+        .status-text {
+            text-align: center;
+            color: #2c3e50;
+            font-size: 1.1em;
+            margin-top: 10px;
+        }
+
+        .results-section {
+            display: none;
+        }
+
+        .results-section.active {
+            display: block;
+        }
+
+        .results-header {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .stat-value {
+            font-size: 2.5em;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .stat-label {
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+
+        .frames-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+            gap: 25px;
+        }
+
+        .frame-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s;
+        }
+
+        .frame-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .frame-image {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .frame-info {
+            padding: 20px;
+        }
+
+        .frame-title {
+            font-size: 1.2em;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+
+        .face-list {
+            list-style: none;
+        }
+
+        .face-item {
+            padding: 10px;
+            margin-bottom: 8px;
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .face-item.known {
+            background: #d4edda;
+            border-left: 4px solid #28a745;
+        }
+
+        .face-item.unknown {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+        }
+
+        .face-item.new {
+            background: #f8d7da;
+            border-left: 4px solid #dc3545;
+        }
+
+        .face-label {
+            font-weight: 600;
+            color: #2c3e50;
+        }
+
+        .face-confidence {
+            font-size: 0.9em;
+            color: #7f8c8d;
+        }
+
+        .legend {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .legend-color {
+            width: 20px;
+            height: 20px;
+            border-radius: 4px;
+        }
+
+        .legend-color.known {
+            background: #28a745;
+        }
+
+        .legend-color.unknown {
+            background: #ffc107;
+        }
+
+        .legend-color.new {
+            background: #dc3545;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: #7f8c8d;
+        }
+
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #667eea;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 20px;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        .error {
+            background: #f8d7da;
+            color: #721c24;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 15px;
+            border-left: 4px solid #dc3545;
+        }
+
+        .success {
+            background: #d4edda;
+            color: #155724;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 15px;
+            border-left: 4px solid #28a745;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <div>
+                    <h1>🎯 VISTA Face Recognition System</h1>
+                    <p class="subtitle">Detect, Recognize, and Track Faces in YouTube Videos</p>
+                </div>
+                <a href="/faces"
+                    style="padding: 12px 25px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 10px; font-weight: 600; transition: all 0.3s;">
+            </div>
+            <div class="status-text" id="statusText">Initializing...</div>
+    </div>
+
+    <div class="results-section" id="resultsSection">
+        <div class="results-header">
+            <h2 style="margin-bottom: 20px; color: #2c3e50;">Results</h2>
+            <div class="stats" id="stats"></div>
+            <div class="legend">
+                <div class="legend-item">
+                    <div class="legend-color known"></div>
+                    <span>Known Face</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color unknown"></div>
+                    <span>Previously Unknown</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color new"></div>
+                    <span>New Unknown</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="frames-grid" id="framesGrid"></div>
+    </div>
+    const progressFill = document.getElementById('progressFill');
+    const statusText = document.getElementById('statusText');
+
+    if (status.total_frames > 0) {
+    const progress = (status.current_frame / status.total_frames) * 100;
+    progressFill.style.width = progress + '%';
+    progressFill.textContent = Math.round(progress) + '%';
+    }
+
+    statusText.textContent = status.status_message;
+
+    if (!status.is_processing && status.results) {
+    clearInterval(statusInterval);
+    loadResults();
+    document.getElementById('processBtn').disabled = false;
+    document.getElementById('processBtn').textContent = '🚀 Process Video';
+    }
+    });
+    }
+
+    function loadResults() {
+    fetch('/api/results')
+    .then(response => response.json())
+    .then(data => {
+    displayResults(data.results);
+    document.getElementById('statusSection').classList.remove('active');
+    document.getElementById('resultsSection').classList.add('active');
+    });
+    }
+
+    function displayResults(results) {
+    const statsDiv = document.getElementById('stats');
+    const framesGrid = document.getElementById('framesGrid');
+
+    // Calculate statistics
+    let totalFaces = 0;
+    let knownFaces = 0;
+    let unknownFaces = 0;
+
+    results.forEach(frame => {
+    totalFaces += frame.faces.length;
+    frame.faces.forEach(face => {
+    if (face.type === 'known') knownFaces++;
+    else unknownFaces++;
+    });
+    });
+
+    // Display stats
+    statsDiv.innerHTML = `
+    <div class="stat-card">
+        <div class="stat-value">${results.length}</div>
+        <div class="stat-label">Frames Processed</div>
+    </div>
+    <div class="stat-card">
+        <div class="stat-value">${totalFaces}</div>
+        <div class="stat-label">Total Faces</div>
+    </div>
+    <div class="stat-card">
+        <div class="stat-value">${knownFaces}</div>
+        <div class="stat-label">Known Faces</div>
+    </div>
+    <div class="stat-card">
+        <div class="stat-value">${unknownFaces}</div>
+        <div class="stat-label">Unknown Faces</div>
+    </div>
+    `;
+
+    // Display frames
+    framesGrid.innerHTML = '';
+    results.forEach(frame => {
+    const frameCard = document.createElement('div');
+    frameCard.className = 'frame-card';
+
+    const facesList = frame.faces.map(face => `
+    <li class="face-item ${face.type}">
+        <span class="face-label">${face.label}</span>
+        <span class="face-confidence">${(face.confidence * 100).toFixed(1)}%</span>
+    </li>
+    `).join('');
+
+    frameCard.innerHTML = `
+    <img src="/static/${frame.annotated_image}" alt="Frame ${frame.frame_idx}" class="frame-image">
+    <div class="frame-info">
+        <div class="frame-title">Frame ${frame.frame_idx + 1} - ${frame.faces.length} face(s)</div>
+        <ul class="face-list">
+            ${facesList}
+        </ul>
+    </div>
+    `;
+
+    framesGrid.appendChild(frameCard);
+    });
+    }
+
+    // Allow Enter key to submit
+    document.getElementById('youtubeUrl').addEventListener('keypress', function (e) {
+    if (e.key === 'Enter') {
+    processVideo();
+    }
+    });
+    </script>
+</body>
+
+</html>

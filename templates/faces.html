@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Face Management - VISTA</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        header {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        h1 {
+            color: #2c3e50;
+            font-size: 2.5em;
+        }
+
+        .subtitle {
+            color: #7f8c8d;
+            font-size: 1.1em;
+            margin-top: 10px;
+        }
+
+        .nav-buttons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .nav-btn {
+            padding: 12px 25px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: 600;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+
+        .nav-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .nav-btn.secondary {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+
+        .tabs {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            display: flex;
+            gap: 15px;
+        }
+
+        .tab-btn {
+            padding: 15px 30px;
+            background: #ecf0f1;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            color: #2c3e50;
+        }
+
+        .tab-btn.active {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .tab-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        .stats-bar {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 15px 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 10px;
+            color: white;
+        }
+
+        .stat-value {
+            font-size: 2em;
+            font-weight: bold;
+        }
+
+        .stat-label {
+            font-size: 0.9em;
+            opacity: 0.9;
+            margin-top: 5px;
+        }
+
+        .faces-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .face-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s;
+        }
+
+        .face-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .face-image-container {
+            width: 100%;
+            height: 280px;
+            background: #f8f9fa;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .face-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .no-image {
+            color: #95a5a6;
+            font-size: 3em;
+        }
+
+        .face-info {
+            padding: 20px;
+        }
+
+        .face-name {
+            font-size: 1.3em;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 15px;
+            word-break: break-word;
+        }
+
+        .face-name.unknown {
+            color: #e67e22;
+        }
+
+        .edit-section {
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 2px solid #ecf0f1;
+        }
+
+        .edit-input {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 14px;
+            margin-bottom: 10px;
+            transition: all 0.3s;
+        }
+
+        .edit-input:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: 10px;
+        }
+
+        .btn {
+            flex: 1;
+            padding: 10px;
+            border: none;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .btn-update {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .btn-update:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-delete {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+        }
+
+        .btn-delete:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(245, 87, 108, 0.4);
+        }
+
+        .btn:disabled {
+            background: #95a5a6;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 60px;
+            color: #7f8c8d;
+        }
+
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #667eea;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 20px;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        .message {
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .message.success {
+            background: #d4edda;
+            color: #155724;
+            border-left: 4px solid #28a745;
+        }
+
+        .message.error {
+            background: #f8d7da;
+            color: #721c24;
+            border-left: 4px solid #dc3545;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 60px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .empty-state-icon {
+            font-size: 4em;
+            margin-bottom: 20px;
+            opacity: 0.5;
+        }
+
+        .empty-state-text {
+            font-size: 1.2em;
+            color: #7f8c8d;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .badge.known {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .badge.unknown {
+            background: #fff3cd;
+            color: #856404;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <div>
+                    <h1>👤 Face Management</h1>
+                    <p class="subtitle">View and manage all detected faces</p>
+                </div>
+                <div class="nav-buttons">
+                    <a href="/" class="nav-btn">🏠 Home</a>
+                    <button onclick="loadFaces()" class="nav-btn secondary">🔄 Refresh</button>
+                </div>
+            </div>
+        </header>
+
+        <div id="messageContainer"></div>
+
+        <div class="stats-bar" id="statsBar">
+            <div class="stat-item">
+                <div class="stat-value" id="knownCount">0</div>
+                <div class="stat-label">Known Faces</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value" id="unknownCount">0</div>
+                <div class="stat-label">Unknown Faces</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value" id="totalCount">0</div>
+                <div class="stat-label">Total Faces</div>
+            </div>
+        </div>
+
+        <div class="tabs">
+            <button class="tab-btn active" onclick="switchTab('all')">All Faces</button>
+            <button class="tab-btn" onclick="switchTab('known')">Known Only</button>
+            <button class="tab-btn" onclick="switchTab('unknown')">Unknown Only</button>
+        </div>
+
+        <div id="allTab" class="tab-content active">
+            <div class="loading" id="loadingAll">
+                <div class="spinner"></div>
+                <p>Loading faces...</p>
+            </div>
+            <div class="faces-grid" id="allFacesGrid"></div>
+        </div>
+
+        <div id="knownTab" class="tab-content">
+            <div class="faces-grid" id="knownFacesGrid"></div>
+        </div>
+
+        <div id="unknownTab" class="tab-content">
+            <div class="faces-grid" id="unknownFacesGrid"></div>
+        </div>
+    </div>
+
+    <script>
+        let facesData = { known: [], unknown: [] };
+        let currentTab = 'all';
+
+        // Load faces on page load
+        window.addEventListener('DOMContentLoaded', loadFaces);
+
+        function switchTab(tab) {
+            currentTab = tab;
+
+            // Update tab buttons
+            document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+
+            // Update tab content
+            document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));
+            document.getElementById(tab + 'Tab').classList.add('active');
+
+            // Render appropriate content
+            renderFaces();
+        }
+
+        function loadFaces() {
+            document.getElementById('loadingAll').style.display = 'block';
+
+            fetch('/api/faces')
+                .then(response => response.json())
+                .then(data => {
+                    facesData = data;
+                    updateStats();
+                    renderFaces();
+                    document.getElementById('loadingAll').style.display = 'none';
+                })
+                .catch(error => {
+                    showMessage('Error loading faces: ' + error.message, 'error');
+                    document.getElementById('loadingAll').style.display = 'none';
+                });
+        }
+
+        function updateStats() {
+            document.getElementById('knownCount').textContent = facesData.known.length;
+            document.getElementById('unknownCount').textContent = facesData.unknown.length;
+            document.getElementById('totalCount').textContent = facesData.known.length + facesData.unknown.length;
+        }
+
+        function renderFaces() {
+            const allGrid = document.getElementById('allFacesGrid');
+            const knownGrid = document.getElementById('knownFacesGrid');
+            const unknownGrid = document.getElementById('unknownFacesGrid');
+
+            allGrid.innerHTML = '';
+            knownGrid.innerHTML = '';
+            unknownGrid.innerHTML = '';
+
+            // Render known faces
+            if (facesData.known.length === 0 && currentTab === 'known') {
+                knownGrid.innerHTML = '<div class="empty-state"><div class="empty-state-icon">😊</div><div class="empty-state-text">No known faces yet. Add faces to data/known_faces/ directory.</div></div>';
+            } else {
+                facesData.known.forEach(face => {
+                    const card = createKnownFaceCard(face);
+                    allGrid.appendChild(card.cloneNode(true));
+                    knownGrid.appendChild(card);
+                });
+            }
+
+            // Render unknown faces
+            if (facesData.unknown.length === 0 && currentTab === 'unknown') {
+                unknownGrid.innerHTML = '<div class="empty-state"><div class="empty-state-icon">🔍</div><div class="empty-state-text">No unknown faces detected yet. Process a video to detect faces.</div></div>';
+            } else {
+                facesData.unknown.forEach(face => {
+                    const card = createUnknownFaceCard(face);
+                    const cardClone = card.cloneNode(true);
+                    // Re-attach event listeners to cloned card
+                    attachUnknownCardEvents(cardClone, face.tag_id);
+                    allGrid.appendChild(cardClone);
+                    unknownGrid.appendChild(card);
+                });
+            }
+
+            if (facesData.known.length === 0 && facesData.unknown.length === 0 && currentTab === 'all') {
+                allGrid.innerHTML = '<div class="empty-state"><div class="empty-state-icon">🎯</div><div class="empty-state-text">No faces detected yet. Process a video to get started!</div></div>';
+            }
+        }
+
+        function createKnownFaceCard(face) {
+            const card = document.createElement('div');
+            card.className = 'face-card';
+
+            const imageHtml = face.image
+                ? `<img src="/static/${face.image}" alt="${face.name}" class="face-image">`
+                : `<div class="no-image">👤</div>`;
+
+            card.innerHTML = `
+                <div class="face-image-container">
+                    ${imageHtml}
+                </div>
+                <div class="face-info">
+                    <span class="badge known">Known Face</span>
+                    <div class="face-name">${face.name}</div>
+                    <div style="color: #7f8c8d; font-size: 0.9em;">
+                        <strong>Type:</strong> Known Person
+                    </div>
+                </div>
+            `;
+
+            return card;
+        }
+
+        function createUnknownFaceCard(face) {
+            const card = document.createElement('div');
+            card.className = 'face-card';
+
+            const imageHtml = face.image
+                ? `<img src="/static/${face.image}" alt="${face.tag_id}" class="face-image">`
+                : `<div class="no-image">❓</div>`;
+
+            card.innerHTML = `
+                <div class="face-image-container">
+                    ${imageHtml}
+                </div>
+                <div class="face-info">
+                    <span class="badge unknown">Unknown Face</span>
+                    <div class="face-name unknown">${face.tag_id}</div>
+                    <div class="edit-section">
+                        <input 
+                            type="text" 
+                            class="edit-input" 
+                            id="input-${face.tag_id}"
+                            placeholder="Enter person's name..."
+                        >
+                        <div class="action-buttons">
+                            <button class="btn btn-update" onclick="updateFaceName('${face.tag_id}')">
+                                ✓ Update
+                            </button>
+                            <button class="btn btn-delete" onclick="deleteFace('${face.tag_id}', 'unknown')">
+                                🗑️ Delete
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            attachUnknownCardEvents(card, face.tag_id);
+            return card;
+        }
+
+        function attachUnknownCardEvents(card, tagId) {
+            const updateBtn = card.querySelector('.btn-update');
+            const deleteBtn = card.querySelector('.btn-delete');
+
+            if (updateBtn) {
+                updateBtn.onclick = () => updateFaceName(tagId);
+            }
+            if (deleteBtn) {
+                deleteBtn.onclick = () => deleteFace(tagId, 'unknown');
+            }
+        }
+
+        function updateFaceName(tagId) {
+            const input = document.getElementById(`input-${tagId}`);
+            const newName = input.value.trim();
+
+            if (!newName) {
+                showMessage('Please enter a name', 'error');
+                return;
+            }
+
+            fetch('/api/faces/update', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({
+                    tag_id: tagId,
+                    new_name: newName
+                })
+            })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.success) {
+                        showMessage(data.message, 'success');
+                        loadFaces(); // Reload faces
+                    } else {
+                        showMessage(data.error || 'Update failed', 'error');
+                    }
+                })
+                .catch(error => {
+                    showMessage('Error: ' + error.message, 'error');
+                });
+        }
+
+        function deleteFace(identifier, type) {
+            if (!confirm(`Are you sure you want to delete ${identifier}?`)) {
+                return;
+            }
+
+            fetch('/api/faces/delete', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({
+                    identifier: identifier,
+                    type: type
+                })
+            })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.success) {
+                        showMessage(data.message, 'success');
+                        loadFaces(); // Reload faces
+                    } else {
+                        showMessage(data.error || 'Delete failed', 'error');
+                    }
+                })
+                .catch(error => {
+                    showMessage('Error: ' + error.message, 'error');
+                });
+        }
+
+        function showMessage(text, type) {
+            const container = document.getElementById('messageContainer');
+            const message = document.createElement('div');
+            message.className = `message ${type}`;
+            message.textContent = text;
+
+            container.innerHTML = '';
+            container.appendChild(message);
+
+            // Auto-hide after 5 seconds
+            setTimeout(() => {
+                message.style.opacity = '0';
+                setTimeout(() => message.remove(), 300);
+            }, 5000);
+        }
+    </script>
+</body>
+
+</html>

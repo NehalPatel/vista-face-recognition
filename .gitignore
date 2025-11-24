@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+videos/
+frames/
+results/
+data/known_faces/*.jpg
+data/known_faces/*.jpeg
+data/known_faces/*.png
+data/unknown_faces/
+data/embeddings/
+
+# Keep directory structure
+!data/known_faces/.gitkeep
+!data/unknown_faces/.gitkeep
+!data/embeddings/known/.gitkeep
+!data/embeddings/unknown/.gitkeep
+!videos/.gitkeep
+!frames/.gitkeep
+!results/.gitkeep
+
+# InsightFace models
+.insightface/
+models/
+
+# Logs
+*.log
+
+# Web interface
+static/annotated_frames/
+!static/annotated_frames/.gitkeep
+static/face_images/
+!static/face_images/.gitkeep
+__pycache__/
+*.pyc

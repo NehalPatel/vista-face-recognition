@@ -1,0 +1,7 @@
+yt-dlp
+opencv-python
+insightface
+numpy
+pillow
+scipy
+onnxruntime

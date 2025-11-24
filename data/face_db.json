@@ -1,0 +1,38 @@
+{
+  "known_faces": {
+    "Test Person": "data/embeddings/known/test.npy",
+    "Lionel Messi": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0029.npy"
+  },
+  "unknown_faces": {
+    "U0002": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0002.npy",
+    "U0003": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0003.npy",
+    "U0004": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0004.npy",
+    "U0005": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0005.npy",
+    "U0006": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0006.npy",
+    "U0007": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0007.npy",
+    "U0008": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0008.npy",
+    "U0009": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0009.npy",
+    "U0010": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0010.npy",
+    "U0011": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0011.npy",
+    "U0012": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0012.npy",
+    "U0013": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0013.npy",
+    "U0014": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0014.npy",
+    "U0015": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0015.npy",
+    "U0016": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0016.npy",
+    "U0017": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0017.npy",
+    "U0018": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0018.npy",
+    "U0019": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0019.npy",
+    "U0020": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0020.npy",
+    "U0021": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0021.npy",
+    "U0022": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0022.npy",
+    "U0023": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0023.npy",
+    "U0024": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0024.npy",
+    "U0025": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0025.npy",
+    "U0026": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0026.npy",
+    "U0027": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0027.npy",
+    "U0028": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0028.npy",
+    "U0029": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0029.npy",
+    "U0030": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0030.npy",
+    "U0031": "C:\\Drive\\vista-face-recognition\\data\\embeddings\\unknown\\face_U0031.npy"
+  }
+}
