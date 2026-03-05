@@ -48,6 +48,17 @@ RECOGNITION_MODEL = "arcface_r100_v1"
 # Detection confidence threshold
 DETECTION_CONFIDENCE = 0.5
 
+
+def get_onnx_providers():
+    """Return ONNX execution providers: CUDA if available, else CPU."""
+    try:
+        import onnxruntime as ort
+        if 'CUDAExecutionProvider' in ort.get_available_providers():
+            return ['CUDAExecutionProvider', 'CPUExecutionProvider']
+    except Exception:
+        pass
+    return ['CPUExecutionProvider']
+
 # ============================================================================
 # Unknown Face Tag Settings
 # ============================================================================

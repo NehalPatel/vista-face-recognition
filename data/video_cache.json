@@ -4341,5 +4341,3472 @@
       "total_faces": 327,
       "processed_at": "2025-11-24T16:34:13.380619"
     }
+  },
+  "ef816f558b4491923c77e16fe2180d65": {
+    "url": "https://www.youtube.com/watch?v=I-C3cz_Kank",
+    "processed_at": "2026-03-05T12:39:31.589958",
+    "results": [
+      {
+        "frame_idx": 0,
+        "frame_name": "frame_0000.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.0,
+            "type": "new",
+            "bbox": [
+              285.90081787109375,
+              100.20433044433594,
+              339.9217529296875,
+              168.07615661621094
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0000.jpg"
+      },
+      {
+        "frame_idx": 1,
+        "frame_name": "frame_0001.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.806443452835083,
+            "type": "unknown",
+            "bbox": [
+              285.1930847167969,
+              87.40171813964844,
+              337.6229248046875,
+              154.41078186035156
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0001.jpg"
+      },
+      {
+        "frame_idx": 2,
+        "frame_name": "frame_0002.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.7746850252151489,
+            "type": "unknown",
+            "bbox": [
+              285.2513122558594,
+              85.35997009277344,
+              337.7832946777344,
+              152.23513793945312
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0002.jpg"
+      },
+      {
+        "frame_idx": 3,
+        "frame_name": "frame_0003.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.7645844221115112,
+            "type": "unknown",
+            "bbox": [
+              285.8582763671875,
+              102.63136291503906,
+              339.4716796875,
+              169.27560424804688
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0003.jpg"
+      },
+      {
+        "frame_idx": 4,
+        "frame_name": "frame_0004.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8199543952941895,
+            "type": "unknown",
+            "bbox": [
+              284.0376281738281,
+              101.3460922241211,
+              337.0202941894531,
+              170.62484741210938
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0004.jpg"
+      },
+      {
+        "frame_idx": 5,
+        "frame_name": "frame_0005.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8173716068267822,
+            "type": "unknown",
+            "bbox": [
+              284.4576110839844,
+              101.73719787597656,
+              337.8424072265625,
+              169.88145446777344
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0005.jpg"
+      },
+      {
+        "frame_idx": 6,
+        "frame_name": "frame_0006.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8617944717407227,
+            "type": "unknown",
+            "bbox": [
+              285.56512451171875,
+              102.39796447753906,
+              339.2598876953125,
+              170.64956665039062
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0006.jpg"
+      },
+      {
+        "frame_idx": 7,
+        "frame_name": "frame_0007.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.911196231842041,
+            "type": "unknown",
+            "bbox": [
+              290.5443115234375,
+              102.02821350097656,
+              344.74713134765625,
+              170.4589080810547
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0007.jpg"
+      },
+      {
+        "frame_idx": 8,
+        "frame_name": "frame_0008.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8972926735877991,
+            "type": "unknown",
+            "bbox": [
+              281.57843017578125,
+              98.98622131347656,
+              336.45611572265625,
+              168.59939575195312
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0008.jpg"
+      },
+      {
+        "frame_idx": 9,
+        "frame_name": "frame_0009.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8793123960494995,
+            "type": "unknown",
+            "bbox": [
+              276.02728271484375,
+              97.40473937988281,
+              330.22515869140625,
+              166.21554565429688
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0009.jpg"
+      },
+      {
+        "frame_idx": 10,
+        "frame_name": "frame_0010.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8546069860458374,
+            "type": "unknown",
+            "bbox": [
+              285.8255615234375,
+              99.46347045898438,
+              340.2406311035156,
+              168.901611328125
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0010.jpg"
+      },
+      {
+        "frame_idx": 11,
+        "frame_name": "frame_0011.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8896393775939941,
+            "type": "unknown",
+            "bbox": [
+              285.9269104003906,
+              100.86775970458984,
+              340.53533935546875,
+              169.75657653808594
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0011.jpg"
+      },
+      {
+        "frame_idx": 12,
+        "frame_name": "frame_0012.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8725751638412476,
+            "type": "unknown",
+            "bbox": [
+              284.43621826171875,
+              98.63812255859375,
+              338.44989013671875,
+              168.85028076171875
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0012.jpg"
+      },
+      {
+        "frame_idx": 13,
+        "frame_name": "frame_0013.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8146989941596985,
+            "type": "unknown",
+            "bbox": [
+              281.3429260253906,
+              106.56538391113281,
+              335.52630615234375,
+              174.09100341796875
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0013.jpg"
+      },
+      {
+        "frame_idx": 14,
+        "frame_name": "frame_0014.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8011063933372498,
+            "type": "unknown",
+            "bbox": [
+              281.3328857421875,
+              105.6361083984375,
+              334.76922607421875,
+              174.1651153564453
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0014.jpg"
+      },
+      {
+        "frame_idx": 15,
+        "frame_name": "frame_0015.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8677165508270264,
+            "type": "unknown",
+            "bbox": [
+              280.654541015625,
+              105.22637176513672,
+              334.5536193847656,
+              176.38168334960938
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0015.jpg"
+      },
+      {
+        "frame_idx": 16,
+        "frame_name": "frame_0016.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8651896715164185,
+            "type": "unknown",
+            "bbox": [
+              279.891357421875,
+              103.35366821289062,
+              334.3079833984375,
+              173.86573791503906
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0016.jpg"
+      },
+      {
+        "frame_idx": 17,
+        "frame_name": "frame_0017.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.9189138412475586,
+            "type": "unknown",
+            "bbox": [
+              279.82293701171875,
+              104.77476501464844,
+              334.3209228515625,
+              175.44500732421875
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0017.jpg"
+      },
+      {
+        "frame_idx": 18,
+        "frame_name": "frame_0018.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.9135831594467163,
+            "type": "unknown",
+            "bbox": [
+              279.7185363769531,
+              104.84053039550781,
+              334.1967468261719,
+              174.32403564453125
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0018.jpg"
+      },
+      {
+        "frame_idx": 19,
+        "frame_name": "frame_0019.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8967639803886414,
+            "type": "unknown",
+            "bbox": [
+              285.0821838378906,
+              102.52354431152344,
+              338.6360778808594,
+              172.03863525390625
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0019.jpg"
+      },
+      {
+        "frame_idx": 20,
+        "frame_name": "frame_0020.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8911311030387878,
+            "type": "unknown",
+            "bbox": [
+              283.6930236816406,
+              104.77827453613281,
+              337.794677734375,
+              173.96792602539062
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0020.jpg"
+      },
+      {
+        "frame_idx": 21,
+        "frame_name": "frame_0021.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8898890614509583,
+            "type": "unknown",
+            "bbox": [
+              281.4813537597656,
+              105.8231430053711,
+              335.1096496582031,
+              174.07806396484375
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0021.jpg"
+      },
+      {
+        "frame_idx": 22,
+        "frame_name": "frame_0022.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8681310415267944,
+            "type": "unknown",
+            "bbox": [
+              278.85382080078125,
+              103.08793640136719,
+              332.8037109375,
+              172.82142639160156
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0022.jpg"
+      },
+      {
+        "frame_idx": 23,
+        "frame_name": "frame_0023.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8512718677520752,
+            "type": "unknown",
+            "bbox": [
+              283.67254638671875,
+              102.53195190429688,
+              337.0613708496094,
+              173.5082244873047
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0023.jpg"
+      },
+      {
+        "frame_idx": 24,
+        "frame_name": "frame_0024.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.834850549697876,
+            "type": "unknown",
+            "bbox": [
+              281.548583984375,
+              100.14476776123047,
+              334.3988952636719,
+              168.93441772460938
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0024.jpg"
+      },
+      {
+        "frame_idx": 25,
+        "frame_name": "frame_0025.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.7969099283218384,
+            "type": "unknown",
+            "bbox": [
+              283.6029968261719,
+              99.34213256835938,
+              336.67529296875,
+              167.94381713867188
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0025.jpg"
+      },
+      {
+        "frame_idx": 26,
+        "frame_name": "frame_0026.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8638946413993835,
+            "type": "unknown",
+            "bbox": [
+              281.54144287109375,
+              104.23910522460938,
+              335.7712097167969,
+              172.96409606933594
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0026.jpg"
+      },
+      {
+        "frame_idx": 27,
+        "frame_name": "frame_0027.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8458008766174316,
+            "type": "unknown",
+            "bbox": [
+              281.9662170410156,
+              103.67033386230469,
+              335.4927062988281,
+              173.06259155273438
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0027.jpg"
+      },
+      {
+        "frame_idx": 28,
+        "frame_name": "frame_0028.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8296401500701904,
+            "type": "unknown",
+            "bbox": [
+              281.3680725097656,
+              103.70343017578125,
+              334.7629699707031,
+              173.59616088867188
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0028.jpg"
+      },
+      {
+        "frame_idx": 29,
+        "frame_name": "frame_0029.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8579519391059875,
+            "type": "unknown",
+            "bbox": [
+              281.4013671875,
+              103.96189880371094,
+              335.1678771972656,
+              174.42605590820312
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0029.jpg"
+      },
+      {
+        "frame_idx": 30,
+        "frame_name": "frame_0030.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8385045528411865,
+            "type": "unknown",
+            "bbox": [
+              281.6739196777344,
+              101.84347534179688,
+              335.2477722167969,
+              170.5693359375
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0030.jpg"
+      },
+      {
+        "frame_idx": 31,
+        "frame_name": "frame_0031.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8470770120620728,
+            "type": "unknown",
+            "bbox": [
+              281.4737854003906,
+              102.13902282714844,
+              335.12677001953125,
+              171.22940063476562
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0031.jpg"
+      },
+      {
+        "frame_idx": 32,
+        "frame_name": "frame_0032.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8413854837417603,
+            "type": "unknown",
+            "bbox": [
+              281.654052734375,
+              104.43499755859375,
+              334.8856506347656,
+              175.2825927734375
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0032.jpg"
+      },
+      {
+        "frame_idx": 33,
+        "frame_name": "frame_0033.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8358882665634155,
+            "type": "unknown",
+            "bbox": [
+              281.3970642089844,
+              103.54804229736328,
+              334.89471435546875,
+              173.58706665039062
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0033.jpg"
+      },
+      {
+        "frame_idx": 34,
+        "frame_name": "frame_0034.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8636934757232666,
+            "type": "unknown",
+            "bbox": [
+              282.7467346191406,
+              98.07579040527344,
+              335.9931640625,
+              165.90090942382812
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0034.jpg"
+      },
+      {
+        "frame_idx": 35,
+        "frame_name": "frame_0035.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8479287028312683,
+            "type": "unknown",
+            "bbox": [
+              283.85064697265625,
+              101.542724609375,
+              336.9742126464844,
+              169.39984130859375
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0035.jpg"
+      },
+      {
+        "frame_idx": 36,
+        "frame_name": "frame_0036.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.7071896195411682,
+            "type": "unknown",
+            "bbox": [
+              293.22283935546875,
+              103.36813354492188,
+              343.2901916503906,
+              173.6103515625
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0036.jpg"
+      },
+      {
+        "frame_idx": 37,
+        "frame_name": "frame_0037.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8913013935089111,
+            "type": "unknown",
+            "bbox": [
+              283.00140380859375,
+              101.97737121582031,
+              336.57257080078125,
+              171.03150939941406
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0037.jpg"
+      },
+      {
+        "frame_idx": 38,
+        "frame_name": "frame_0038.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8846283555030823,
+            "type": "unknown",
+            "bbox": [
+              282.62237548828125,
+              103.48341369628906,
+              336.385498046875,
+              172.0144805908203
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0038.jpg"
+      },
+      {
+        "frame_idx": 39,
+        "frame_name": "frame_0039.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8960626125335693,
+            "type": "unknown",
+            "bbox": [
+              282.79168701171875,
+              102.99317169189453,
+              337.314453125,
+              172.513671875
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0039.jpg"
+      },
+      {
+        "frame_idx": 40,
+        "frame_name": "frame_0040.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8643676042556763,
+            "type": "unknown",
+            "bbox": [
+              281.7117919921875,
+              108.16093444824219,
+              335.537353515625,
+              175.96624755859375
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0040.jpg"
+      },
+      {
+        "frame_idx": 41,
+        "frame_name": "frame_0041.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8859642744064331,
+            "type": "unknown",
+            "bbox": [
+              280.99139404296875,
+              102.35889434814453,
+              334.23455810546875,
+              172.20779418945312
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0041.jpg"
+      },
+      {
+        "frame_idx": 42,
+        "frame_name": "frame_0042.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.863581657409668,
+            "type": "unknown",
+            "bbox": [
+              281.40411376953125,
+              104.07261657714844,
+              335.2798767089844,
+              172.82540893554688
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0042.jpg"
+      },
+      {
+        "frame_idx": 43,
+        "frame_name": "frame_0043.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8618329167366028,
+            "type": "unknown",
+            "bbox": [
+              280.8891906738281,
+              105.26248168945312,
+              334.7742614746094,
+              175.3330078125
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0043.jpg"
+      },
+      {
+        "frame_idx": 44,
+        "frame_name": "frame_0044.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8557349443435669,
+            "type": "unknown",
+            "bbox": [
+              281.2772216796875,
+              104.58494567871094,
+              334.8371887207031,
+              174.1627655029297
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0044.jpg"
+      },
+      {
+        "frame_idx": 45,
+        "frame_name": "frame_0045.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8449780344963074,
+            "type": "unknown",
+            "bbox": [
+              279.5670471191406,
+              102.88972473144531,
+              333.436279296875,
+              171.3969268798828
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0045.jpg"
+      },
+      {
+        "frame_idx": 46,
+        "frame_name": "frame_0046.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8347899913787842,
+            "type": "unknown",
+            "bbox": [
+              282.129150390625,
+              103.52374267578125,
+              335.8318176269531,
+              173.5170440673828
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0046.jpg"
+      },
+      {
+        "frame_idx": 47,
+        "frame_name": "frame_0047.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8344070911407471,
+            "type": "unknown",
+            "bbox": [
+              283.8465881347656,
+              103.61454010009766,
+              337.73516845703125,
+              173.28170776367188
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0047.jpg"
+      },
+      {
+        "frame_idx": 48,
+        "frame_name": "frame_0048.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8402591943740845,
+            "type": "unknown",
+            "bbox": [
+              291.6553649902344,
+              99.62122344970703,
+              346.2911376953125,
+              167.956298828125
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0048.jpg"
+      },
+      {
+        "frame_idx": 49,
+        "frame_name": "frame_0049.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.7687864303588867,
+            "type": "unknown",
+            "bbox": [
+              286.1738586425781,
+              86.17604064941406,
+              338.8370666503906,
+              152.7497100830078
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0049.jpg"
+      },
+      {
+        "frame_idx": 50,
+        "frame_name": "frame_0050.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.7650161385536194,
+            "type": "unknown",
+            "bbox": [
+              284.86517333984375,
+              85.96903228759766,
+              337.3704528808594,
+              150.74667358398438
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0050.jpg"
+      },
+      {
+        "frame_idx": 51,
+        "frame_name": "frame_0051.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.7953717708587646,
+            "type": "unknown",
+            "bbox": [
+              284.716064453125,
+              101.11194610595703,
+              337.58795166015625,
+              168.36004638671875
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0051.jpg"
+      },
+      {
+        "frame_idx": 52,
+        "frame_name": "frame_0052.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8621357083320618,
+            "type": "unknown",
+            "bbox": [
+              284.0029296875,
+              101.19248962402344,
+              337.2061462402344,
+              171.04994201660156
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0052.jpg"
+      },
+      {
+        "frame_idx": 53,
+        "frame_name": "frame_0053.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.839826762676239,
+            "type": "unknown",
+            "bbox": [
+              284.6168212890625,
+              101.03582763671875,
+              337.808837890625,
+              169.69174194335938
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0053.jpg"
+      },
+      {
+        "frame_idx": 54,
+        "frame_name": "frame_0054.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8729934096336365,
+            "type": "unknown",
+            "bbox": [
+              285.74334716796875,
+              102.26335144042969,
+              339.6800842285156,
+              170.8582305908203
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0054.jpg"
+      },
+      {
+        "frame_idx": 55,
+        "frame_name": "frame_0055.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.9142158627510071,
+            "type": "unknown",
+            "bbox": [
+              289.78314208984375,
+              101.66112518310547,
+              343.931640625,
+              168.93539428710938
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0055.jpg"
+      },
+      {
+        "frame_idx": 56,
+        "frame_name": "frame_0056.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.88494473695755,
+            "type": "unknown",
+            "bbox": [
+              278.5449523925781,
+              99.16404724121094,
+              333.4919738769531,
+              169.12474060058594
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0056.jpg"
+      },
+      {
+        "frame_idx": 57,
+        "frame_name": "frame_0057.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8789355754852295,
+            "type": "unknown",
+            "bbox": [
+              275.9062805175781,
+              97.09664916992188,
+              330.3194885253906,
+              166.57118225097656
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0057.jpg"
+      },
+      {
+        "frame_idx": 58,
+        "frame_name": "frame_0058.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8846760392189026,
+            "type": "unknown",
+            "bbox": [
+              287.2856140136719,
+              102.50409698486328,
+              341.0732727050781,
+              169.60260009765625
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0058.jpg"
+      },
+      {
+        "frame_idx": 59,
+        "frame_name": "frame_0059.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8631830215454102,
+            "type": "unknown",
+            "bbox": [
+              286.57684326171875,
+              104.04806518554688,
+              340.94842529296875,
+              172.77980041503906
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0059.jpg"
+      },
+      {
+        "frame_idx": 60,
+        "frame_name": "frame_0060.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8658992052078247,
+            "type": "unknown",
+            "bbox": [
+              282.4471435546875,
+              101.19204711914062,
+              335.6990966796875,
+              169.75314331054688
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0060.jpg"
+      },
+      {
+        "frame_idx": 61,
+        "frame_name": "frame_0061.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8443702459335327,
+            "type": "unknown",
+            "bbox": [
+              281.05712890625,
+              101.33142852783203,
+              335.56298828125,
+              170.5557098388672
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0061.jpg"
+      },
+      {
+        "frame_idx": 62,
+        "frame_name": "frame_0062.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8895619511604309,
+            "type": "unknown",
+            "bbox": [
+              282.0873718261719,
+              102.57148742675781,
+              335.9217224121094,
+              171.80380249023438
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0062.jpg"
+      },
+      {
+        "frame_idx": 63,
+        "frame_name": "frame_0063.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8041298389434814,
+            "type": "unknown",
+            "bbox": [
+              280.4732971191406,
+              104.66949462890625,
+              334.3150634765625,
+              175.6641845703125
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0063.jpg"
+      },
+      {
+        "frame_idx": 64,
+        "frame_name": "frame_0064.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8612711429595947,
+            "type": "unknown",
+            "bbox": [
+              279.8171081542969,
+              104.60423278808594,
+              334.19024658203125,
+              175.07553100585938
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0064.jpg"
+      },
+      {
+        "frame_idx": 65,
+        "frame_name": "frame_0065.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.9000518321990967,
+            "type": "unknown",
+            "bbox": [
+              279.9353942871094,
+              105.05078125,
+              334.1494445800781,
+              175.41647338867188
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0065.jpg"
+      },
+      {
+        "frame_idx": 66,
+        "frame_name": "frame_0066.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.9088606834411621,
+            "type": "unknown",
+            "bbox": [
+              279.8465576171875,
+              105.0937728881836,
+              334.124755859375,
+              174.56204223632812
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0066.jpg"
+      },
+      {
+        "frame_idx": 67,
+        "frame_name": "frame_0067.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8880765438079834,
+            "type": "unknown",
+            "bbox": [
+              283.4888610839844,
+              103.59593200683594,
+              337.1687316894531,
+              173.4187469482422
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0067.jpg"
+      },
+      {
+        "frame_idx": 68,
+        "frame_name": "frame_0068.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.918197512626648,
+            "type": "unknown",
+            "bbox": [
+              282.9866638183594,
+              101.42408752441406,
+              336.5748596191406,
+              171.32464599609375
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0068.jpg"
+      },
+      {
+        "frame_idx": 69,
+        "frame_name": "frame_0069.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8804338574409485,
+            "type": "unknown",
+            "bbox": [
+              281.31365966796875,
+              105.505126953125,
+              334.63385009765625,
+              174.3772735595703
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0069.jpg"
+      },
+      {
+        "frame_idx": 70,
+        "frame_name": "frame_0070.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.833854079246521,
+            "type": "unknown",
+            "bbox": [
+              280.5020751953125,
+              102.97496795654297,
+              334.10650634765625,
+              171.07542419433594
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0070.jpg"
+      },
+      {
+        "frame_idx": 71,
+        "frame_name": "frame_0071.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8440310955047607,
+            "type": "unknown",
+            "bbox": [
+              283.3208312988281,
+              103.37641143798828,
+              336.7924499511719,
+              173.31756591796875
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0071.jpg"
+      },
+      {
+        "frame_idx": 72,
+        "frame_name": "frame_0072.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8153325319290161,
+            "type": "unknown",
+            "bbox": [
+              281.4222106933594,
+              100.63406372070312,
+              334.5772399902344,
+              170.4635467529297
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0072.jpg"
+      },
+      {
+        "frame_idx": 73,
+        "frame_name": "frame_0073.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8384182453155518,
+            "type": "unknown",
+            "bbox": [
+              283.1488037109375,
+              102.01785278320312,
+              336.6280212402344,
+              171.09751892089844
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0073.jpg"
+      },
+      {
+        "frame_idx": 74,
+        "frame_name": "frame_0074.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.845778226852417,
+            "type": "unknown",
+            "bbox": [
+              281.9482727050781,
+              103.44032287597656,
+              335.47283935546875,
+              172.5760040283203
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0074.jpg"
+      },
+      {
+        "frame_idx": 75,
+        "frame_name": "frame_0075.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8385449647903442,
+            "type": "unknown",
+            "bbox": [
+              281.8628234863281,
+              103.43795776367188,
+              335.551513671875,
+              173.31674194335938
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0075.jpg"
+      },
+      {
+        "frame_idx": 76,
+        "frame_name": "frame_0076.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8562637567520142,
+            "type": "unknown",
+            "bbox": [
+              281.3105163574219,
+              104.2785873413086,
+              334.5213317871094,
+              174.06027221679688
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0076.jpg"
+      },
+      {
+        "frame_idx": 77,
+        "frame_name": "frame_0077.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8665388822555542,
+            "type": "unknown",
+            "bbox": [
+              281.0188903808594,
+              102.77720642089844,
+              334.64007568359375,
+              172.7645721435547
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0077.jpg"
+      },
+      {
+        "frame_idx": 78,
+        "frame_name": "frame_0078.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8708736300468445,
+            "type": "unknown",
+            "bbox": [
+              281.7247009277344,
+              102.05348205566406,
+              335.6513671875,
+              172.35546875
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0078.jpg"
+      },
+      {
+        "frame_idx": 79,
+        "frame_name": "frame_0079.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8747875690460205,
+            "type": "unknown",
+            "bbox": [
+              281.3619079589844,
+              101.01138305664062,
+              335.0215148925781,
+              171.77996826171875
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0079.jpg"
+      },
+      {
+        "frame_idx": 80,
+        "frame_name": "frame_0080.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8441554307937622,
+            "type": "unknown",
+            "bbox": [
+              282.02789306640625,
+              104.59320068359375,
+              335.37005615234375,
+              173.4438934326172
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0080.jpg"
+      },
+      {
+        "frame_idx": 81,
+        "frame_name": "frame_0081.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8708044290542603,
+            "type": "unknown",
+            "bbox": [
+              277.9776916503906,
+              101.91348266601562,
+              332.8759765625,
+              170.5879364013672
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0081.jpg"
+      },
+      {
+        "frame_idx": 82,
+        "frame_name": "frame_0082.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8767642974853516,
+            "type": "unknown",
+            "bbox": [
+              288.3923645019531,
+              100.32819366455078,
+              342.6983947753906,
+              170.095703125
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0082.jpg"
+      },
+      {
+        "frame_idx": 83,
+        "frame_name": "frame_0083.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.7981454133987427,
+            "type": "unknown",
+            "bbox": [
+              285.2242126464844,
+              102.96922302246094,
+              338.41705322265625,
+              171.9650115966797
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0083.jpg"
+      },
+      {
+        "frame_idx": 84,
+        "frame_name": "frame_0084.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.815462589263916,
+            "type": "unknown",
+            "bbox": [
+              283.8434753417969,
+              103.72201538085938,
+              337.8338623046875,
+              172.28335571289062
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0084.jpg"
+      },
+      {
+        "frame_idx": 85,
+        "frame_name": "frame_0085.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.86244797706604,
+            "type": "unknown",
+            "bbox": [
+              282.6520690917969,
+              103.03433227539062,
+              336.07293701171875,
+              171.31959533691406
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0085.jpg"
+      },
+      {
+        "frame_idx": 86,
+        "frame_name": "frame_0086.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8740093111991882,
+            "type": "unknown",
+            "bbox": [
+              282.17449951171875,
+              103.06929016113281,
+              335.7017822265625,
+              171.39833068847656
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0086.jpg"
+      },
+      {
+        "frame_idx": 87,
+        "frame_name": "frame_0087.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.882836103439331,
+            "type": "unknown",
+            "bbox": [
+              282.40570068359375,
+              100.8984146118164,
+              336.1048889160156,
+              170.23138427734375
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0087.jpg"
+      },
+      {
+        "frame_idx": 88,
+        "frame_name": "frame_0088.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8492228984832764,
+            "type": "unknown",
+            "bbox": [
+              284.9786682128906,
+              101.72425842285156,
+              338.8257751464844,
+              170.93978881835938
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0088.jpg"
+      },
+      {
+        "frame_idx": 89,
+        "frame_name": "frame_0089.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8568779230117798,
+            "type": "unknown",
+            "bbox": [
+              279.681640625,
+              102.4725570678711,
+              333.7176208496094,
+              173.76039123535156
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0089.jpg"
+      },
+      {
+        "frame_idx": 90,
+        "frame_name": "frame_0090.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8759225010871887,
+            "type": "unknown",
+            "bbox": [
+              281.5465087890625,
+              102.85494995117188,
+              335.4552001953125,
+              172.256103515625
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0090.jpg"
+      },
+      {
+        "frame_idx": 91,
+        "frame_name": "frame_0091.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8248026967048645,
+            "type": "unknown",
+            "bbox": [
+              279.5110778808594,
+              104.69969177246094,
+              333.8639831542969,
+              174.90650939941406
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0091.jpg"
+      },
+      {
+        "frame_idx": 92,
+        "frame_name": "frame_0092.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.849480390548706,
+            "type": "unknown",
+            "bbox": [
+              281.3658142089844,
+              103.74380493164062,
+              335.1973876953125,
+              174.04815673828125
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0092.jpg"
+      },
+      {
+        "frame_idx": 93,
+        "frame_name": "frame_0093.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8624618649482727,
+            "type": "unknown",
+            "bbox": [
+              279.2062683105469,
+              103.20407104492188,
+              333.2327880859375,
+              172.14688110351562
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0093.jpg"
+      },
+      {
+        "frame_idx": 94,
+        "frame_name": "frame_0094.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8459613919258118,
+            "type": "unknown",
+            "bbox": [
+              281.8531188964844,
+              102.356201171875,
+              335.60833740234375,
+              172.23953247070312
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0094.jpg"
+      },
+      {
+        "frame_idx": 95,
+        "frame_name": "frame_0095.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8638890981674194,
+            "type": "unknown",
+            "bbox": [
+              283.1003723144531,
+              104.6702880859375,
+              337.5488586425781,
+              173.0804443359375
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0095.jpg"
+      },
+      {
+        "frame_idx": 96,
+        "frame_name": "frame_0096.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8398853540420532,
+            "type": "unknown",
+            "bbox": [
+              288.8746337890625,
+              95.21249389648438,
+              341.9986877441406,
+              163.48135375976562
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0096.jpg"
+      },
+      {
+        "frame_idx": 97,
+        "frame_name": "frame_0097.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.7733780741691589,
+            "type": "unknown",
+            "bbox": [
+              287.5648193359375,
+              86.61151885986328,
+              340.3946838378906,
+              152.72421264648438
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0097.jpg"
+      },
+      {
+        "frame_idx": 98,
+        "frame_name": "frame_0098.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.7808774709701538,
+            "type": "unknown",
+            "bbox": [
+              284.3205261230469,
+              84.68819427490234,
+              336.6185302734375,
+              149.42771911621094
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0098.jpg"
+      },
+      {
+        "frame_idx": 99,
+        "frame_name": "frame_0099.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.7946691513061523,
+            "type": "unknown",
+            "bbox": [
+              284.0328674316406,
+              99.54690551757812,
+              336.80682373046875,
+              168.70899963378906
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0099.jpg"
+      },
+      {
+        "frame_idx": 100,
+        "frame_name": "frame_0100.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8300769925117493,
+            "type": "unknown",
+            "bbox": [
+              284.2744140625,
+              100.98746490478516,
+              337.41241455078125,
+              170.91407775878906
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0100.jpg"
+      },
+      {
+        "frame_idx": 101,
+        "frame_name": "frame_0101.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8351501822471619,
+            "type": "unknown",
+            "bbox": [
+              284.8353576660156,
+              101.20089721679688,
+              338.5003967285156,
+              170.64688110351562
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0101.jpg"
+      },
+      {
+        "frame_idx": 102,
+        "frame_name": "frame_0102.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.871565043926239,
+            "type": "unknown",
+            "bbox": [
+              286.30010986328125,
+              101.94244384765625,
+              340.61688232421875,
+              171.23739624023438
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0102.jpg"
+      },
+      {
+        "frame_idx": 103,
+        "frame_name": "frame_0103.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.9147311449050903,
+            "type": "unknown",
+            "bbox": [
+              288.11480712890625,
+              101.09700012207031,
+              341.9929504394531,
+              168.87574768066406
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0103.jpg"
+      },
+      {
+        "frame_idx": 104,
+        "frame_name": "frame_0104.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8792622089385986,
+            "type": "unknown",
+            "bbox": [
+              278.2651672363281,
+              101.13707733154297,
+              332.59039306640625,
+              169.60789489746094
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0104.jpg"
+      },
+      {
+        "frame_idx": 105,
+        "frame_name": "frame_0105.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8610120415687561,
+            "type": "unknown",
+            "bbox": [
+              276.8099365234375,
+              98.4627456665039,
+              330.9237976074219,
+              168.24049377441406
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0105.jpg"
+      },
+      {
+        "frame_idx": 106,
+        "frame_name": "frame_0106.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8713212013244629,
+            "type": "unknown",
+            "bbox": [
+              287.5150146484375,
+              102.48218536376953,
+              341.6578369140625,
+              170.74505615234375
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0106.jpg"
+      },
+      {
+        "frame_idx": 107,
+        "frame_name": "frame_0107.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8322044014930725,
+            "type": "unknown",
+            "bbox": [
+              287.62841796875,
+              99.19140625,
+              341.8950500488281,
+              169.29281616210938
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0107.jpg"
+      },
+      {
+        "frame_idx": 108,
+        "frame_name": "frame_0108.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8872358798980713,
+            "type": "unknown",
+            "bbox": [
+              281.8327941894531,
+              98.64547729492188,
+              335.85028076171875,
+              168.26475524902344
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0108.jpg"
+      },
+      {
+        "frame_idx": 109,
+        "frame_name": "frame_0109.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8517167568206787,
+            "type": "unknown",
+            "bbox": [
+              280.93829345703125,
+              101.82772064208984,
+              335.71807861328125,
+              171.4149627685547
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0109.jpg"
+      },
+      {
+        "frame_idx": 110,
+        "frame_name": "frame_0110.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8199604153633118,
+            "type": "unknown",
+            "bbox": [
+              281.72882080078125,
+              103.67056274414062,
+              335.21722412109375,
+              173.5915985107422
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0110.jpg"
+      },
+      {
+        "frame_idx": 111,
+        "frame_name": "frame_0111.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8302488327026367,
+            "type": "unknown",
+            "bbox": [
+              280.5520935058594,
+              103.17198181152344,
+              334.47137451171875,
+              172.2241973876953
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0111.jpg"
+      },
+      {
+        "frame_idx": 112,
+        "frame_name": "frame_0112.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8764609694480896,
+            "type": "unknown",
+            "bbox": [
+              279.6317138671875,
+              104.93875122070312,
+              333.8479309082031,
+              174.59666442871094
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0112.jpg"
+      },
+      {
+        "frame_idx": 113,
+        "frame_name": "frame_0113.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.9173954725265503,
+            "type": "unknown",
+            "bbox": [
+              279.835693359375,
+              104.86746978759766,
+              334.0468444824219,
+              175.50819396972656
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0113.jpg"
+      },
+      {
+        "frame_idx": 114,
+        "frame_name": "frame_0114.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8557085990905762,
+            "type": "unknown",
+            "bbox": [
+              280.3512878417969,
+              105.36351013183594,
+              334.0992736816406,
+              174.3081817626953
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0114.jpg"
+      },
+      {
+        "frame_idx": 115,
+        "frame_name": "frame_0115.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.893764853477478,
+            "type": "unknown",
+            "bbox": [
+              285.5650634765625,
+              103.01002502441406,
+              340.2445068359375,
+              173.0785675048828
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0115.jpg"
+      },
+      {
+        "frame_idx": 116,
+        "frame_name": "frame_0116.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8720805644989014,
+            "type": "unknown",
+            "bbox": [
+              281.87646484375,
+              108.41252136230469,
+              336.5486145019531,
+              176.55181884765625
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0116.jpg"
+      },
+      {
+        "frame_idx": 117,
+        "frame_name": "frame_0117.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8396589159965515,
+            "type": "unknown",
+            "bbox": [
+              279.1397705078125,
+              103.82025146484375,
+              333.2051696777344,
+              173.039794921875
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0117.jpg"
+      },
+      {
+        "frame_idx": 118,
+        "frame_name": "frame_0118.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8665353655815125,
+            "type": "unknown",
+            "bbox": [
+              283.9590148925781,
+              102.99234008789062,
+              338.09710693359375,
+              171.40933227539062
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0118.jpg"
+      },
+      {
+        "frame_idx": 119,
+        "frame_name": "frame_0119.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8491300344467163,
+            "type": "unknown",
+            "bbox": [
+              282.84765625,
+              101.5729751586914,
+              335.9700622558594,
+              171.1728057861328
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0119.jpg"
+      },
+      {
+        "frame_idx": 120,
+        "frame_name": "frame_0120.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8274097442626953,
+            "type": "unknown",
+            "bbox": [
+              282.4713439941406,
+              102.4451904296875,
+              336.2288818359375,
+              172.04360961914062
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0120.jpg"
+      },
+      {
+        "frame_idx": 121,
+        "frame_name": "frame_0121.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8438475131988525,
+            "type": "unknown",
+            "bbox": [
+              283.0151062011719,
+              102.09791564941406,
+              336.63726806640625,
+              171.05950927734375
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0121.jpg"
+      },
+      {
+        "frame_idx": 122,
+        "frame_name": "frame_0122.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8322528600692749,
+            "type": "unknown",
+            "bbox": [
+              281.1878662109375,
+              103.43669128417969,
+              334.4806213378906,
+              173.2447967529297
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0122.jpg"
+      },
+      {
+        "frame_idx": 123,
+        "frame_name": "frame_0123.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8657410144805908,
+            "type": "unknown",
+            "bbox": [
+              282.3662414550781,
+              100.55671691894531,
+              335.59173583984375,
+              169.7653350830078
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0123.jpg"
+      },
+      {
+        "frame_idx": 124,
+        "frame_name": "frame_0124.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8868379592895508,
+            "type": "unknown",
+            "bbox": [
+              282.69659423828125,
+              105.69902038574219,
+              336.5231628417969,
+              173.99520874023438
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0124.jpg"
+      },
+      {
+        "frame_idx": 125,
+        "frame_name": "frame_0125.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8776190876960754,
+            "type": "unknown",
+            "bbox": [
+              281.2942199707031,
+              103.54963684082031,
+              334.58331298828125,
+              172.90650939941406
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0125.jpg"
+      },
+      {
+        "frame_idx": 126,
+        "frame_name": "frame_0126.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8628233671188354,
+            "type": "unknown",
+            "bbox": [
+              282.5395202636719,
+              103.03173828125,
+              336.3976745605469,
+              171.56312561035156
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0126.jpg"
+      },
+      {
+        "frame_idx": 127,
+        "frame_name": "frame_0127.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8648665547370911,
+            "type": "unknown",
+            "bbox": [
+              281.1365661621094,
+              101.70487213134766,
+              334.53265380859375,
+              170.9298553466797
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0127.jpg"
+      },
+      {
+        "frame_idx": 128,
+        "frame_name": "frame_0128.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.9049879312515259,
+            "type": "unknown",
+            "bbox": [
+              281.72235107421875,
+              102.57171630859375,
+              335.55548095703125,
+              173.38644409179688
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0128.jpg"
+      },
+      {
+        "frame_idx": 129,
+        "frame_name": "frame_0129.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.868975043296814,
+            "type": "unknown",
+            "bbox": [
+              272.0436096191406,
+              100.2542953491211,
+              327.7544860839844,
+              168.90963745117188
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0129.jpg"
+      },
+      {
+        "frame_idx": 130,
+        "frame_name": "frame_0130.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8375074863433838,
+            "type": "unknown",
+            "bbox": [
+              287.6120300292969,
+              101.46331787109375,
+              341.8794860839844,
+              170.8224334716797
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0130.jpg"
+      },
+      {
+        "frame_idx": 131,
+        "frame_name": "frame_0131.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.6836391687393188,
+            "type": "unknown",
+            "bbox": [
+              291.74298095703125,
+              102.16026306152344,
+              341.6636657714844,
+              172.29627990722656
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0131.jpg"
+      },
+      {
+        "frame_idx": 132,
+        "frame_name": "frame_0132.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8653262257575989,
+            "type": "unknown",
+            "bbox": [
+              286.6506042480469,
+              100.597412109375,
+              340.7774353027344,
+              171.2238311767578
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0132.jpg"
+      },
+      {
+        "frame_idx": 133,
+        "frame_name": "frame_0133.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8515589237213135,
+            "type": "unknown",
+            "bbox": [
+              283.4096984863281,
+              101.95985412597656,
+              337.28411865234375,
+              171.39187622070312
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0133.jpg"
+      },
+      {
+        "frame_idx": 134,
+        "frame_name": "frame_0134.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.9203394651412964,
+            "type": "unknown",
+            "bbox": [
+              281.54083251953125,
+              102.17720794677734,
+              335.36151123046875,
+              171.92369079589844
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0134.jpg"
+      },
+      {
+        "frame_idx": 135,
+        "frame_name": "frame_0135.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8889260292053223,
+            "type": "unknown",
+            "bbox": [
+              282.64093017578125,
+              105.69115447998047,
+              336.6448059082031,
+              175.71397399902344
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0135.jpg"
+      },
+      {
+        "frame_idx": 136,
+        "frame_name": "frame_0136.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8812730312347412,
+            "type": "unknown",
+            "bbox": [
+              284.9687805175781,
+              103.2739486694336,
+              339.1064453125,
+              172.65061950683594
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0136.jpg"
+      },
+      {
+        "frame_idx": 137,
+        "frame_name": "frame_0137.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8263159394264221,
+            "type": "unknown",
+            "bbox": [
+              280.4040222167969,
+              101.25827026367188,
+              334.05413818359375,
+              170.2220458984375
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0137.jpg"
+      },
+      {
+        "frame_idx": 138,
+        "frame_name": "frame_0138.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.855168342590332,
+            "type": "unknown",
+            "bbox": [
+              280.7552795410156,
+              104.83860778808594,
+              334.5103454589844,
+              174.1174774169922
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0138.jpg"
+      },
+      {
+        "frame_idx": 139,
+        "frame_name": "frame_0139.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8657464981079102,
+            "type": "unknown",
+            "bbox": [
+              280.2751159667969,
+              103.76985168457031,
+              334.3013000488281,
+              173.6449432373047
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0139.jpg"
+      },
+      {
+        "frame_idx": 140,
+        "frame_name": "frame_0140.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8124415874481201,
+            "type": "unknown",
+            "bbox": [
+              281.3066101074219,
+              103.5236587524414,
+              334.8570251464844,
+              173.48861694335938
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0140.jpg"
+      },
+      {
+        "frame_idx": 141,
+        "frame_name": "frame_0141.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8601561188697815,
+            "type": "unknown",
+            "bbox": [
+              279.4233093261719,
+              103.85740661621094,
+              333.49884033203125,
+              172.03375244140625
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0141.jpg"
+      },
+      {
+        "frame_idx": 142,
+        "frame_name": "frame_0142.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.800564169883728,
+            "type": "unknown",
+            "bbox": [
+              284.222900390625,
+              103.94295501708984,
+              338.34307861328125,
+              173.43971252441406
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0142.jpg"
+      },
+      {
+        "frame_idx": 143,
+        "frame_name": "frame_0143.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8445631265640259,
+            "type": "unknown",
+            "bbox": [
+              283.3435363769531,
+              100.22624969482422,
+              336.93896484375,
+              168.8158416748047
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0143.jpg"
+      },
+      {
+        "frame_idx": 144,
+        "frame_name": "frame_0144.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.802375853061676,
+            "type": "unknown",
+            "bbox": [
+              286.6837158203125,
+              90.42057037353516,
+              339.844482421875,
+              158.41213989257812
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0144.jpg"
+      },
+      {
+        "frame_idx": 145,
+        "frame_name": "frame_0145.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.7751630544662476,
+            "type": "unknown",
+            "bbox": [
+              286.110107421875,
+              85.9687271118164,
+              338.8647155761719,
+              152.69091796875
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0145.jpg"
+      },
+      {
+        "frame_idx": 146,
+        "frame_name": "frame_0146.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.7789982557296753,
+            "type": "unknown",
+            "bbox": [
+              284.7852783203125,
+              84.76203155517578,
+              337.58746337890625,
+              150.4424285888672
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0146.jpg"
+      },
+      {
+        "frame_idx": 147,
+        "frame_name": "frame_0147.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8331496715545654,
+            "type": "unknown",
+            "bbox": [
+              284.0148620605469,
+              100.39030456542969,
+              336.78466796875,
+              169.92930603027344
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0147.jpg"
+      },
+      {
+        "frame_idx": 148,
+        "frame_name": "frame_0148.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8565287590026855,
+            "type": "unknown",
+            "bbox": [
+              284.4912109375,
+              101.35845947265625,
+              337.6815185546875,
+              170.84498596191406
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0148.jpg"
+      },
+      {
+        "frame_idx": 149,
+        "frame_name": "frame_0149.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.843978762626648,
+            "type": "unknown",
+            "bbox": [
+              285.1033935546875,
+              101.97725677490234,
+              338.8298645019531,
+              170.62283325195312
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0149.jpg"
+      },
+      {
+        "frame_idx": 150,
+        "frame_name": "frame_0150.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8894132971763611,
+            "type": "unknown",
+            "bbox": [
+              288.7464599609375,
+              102.93244934082031,
+              342.7279052734375,
+              171.25485229492188
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0150.jpg"
+      },
+      {
+        "frame_idx": 151,
+        "frame_name": "frame_0151.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.888309121131897,
+            "type": "unknown",
+            "bbox": [
+              285.2806091308594,
+              98.93220520019531,
+              339.7093505859375,
+              167.708251953125
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0151.jpg"
+      },
+      {
+        "frame_idx": 152,
+        "frame_name": "frame_0152.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8763856887817383,
+            "type": "unknown",
+            "bbox": [
+              277.9006042480469,
+              99.98250579833984,
+              332.55560302734375,
+              169.78302001953125
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0152.jpg"
+      },
+      {
+        "frame_idx": 153,
+        "frame_name": "frame_0153.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.7709816694259644,
+            "type": "unknown",
+            "bbox": [
+              280.1978759765625,
+              103.87066650390625,
+              334.4173583984375,
+              171.9639434814453
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0153.jpg"
+      },
+      {
+        "frame_idx": 154,
+        "frame_name": "frame_0154.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.9064123630523682,
+            "type": "unknown",
+            "bbox": [
+              287.0847473144531,
+              101.8115234375,
+              341.2154235839844,
+              170.68377685546875
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0154.jpg"
+      },
+      {
+        "frame_idx": 155,
+        "frame_name": "frame_0155.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8689723014831543,
+            "type": "unknown",
+            "bbox": [
+              284.9520263671875,
+              99.53373718261719,
+              338.2332458496094,
+              169.41165161132812
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0155.jpg"
+      },
+      {
+        "frame_idx": 156,
+        "frame_name": "frame_0156.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8354044556617737,
+            "type": "unknown",
+            "bbox": [
+              281.2952880859375,
+              101.0010757446289,
+              335.4344482421875,
+              170.22225952148438
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0156.jpg"
+      },
+      {
+        "frame_idx": 157,
+        "frame_name": "frame_0157.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8328226804733276,
+            "type": "unknown",
+            "bbox": [
+              280.9359436035156,
+              101.47796630859375,
+              335.26214599609375,
+              169.75314331054688
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0157.jpg"
+      },
+      {
+        "frame_idx": 158,
+        "frame_name": "frame_0158.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8081268668174744,
+            "type": "unknown",
+            "bbox": [
+              281.5195007324219,
+              104.17721557617188,
+              334.8185729980469,
+              173.50784301757812
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0158.jpg"
+      },
+      {
+        "frame_idx": 159,
+        "frame_name": "frame_0159.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8589270114898682,
+            "type": "unknown",
+            "bbox": [
+              279.9442443847656,
+              103.28911590576172,
+              334.30706787109375,
+              173.0819091796875
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0159.jpg"
+      },
+      {
+        "frame_idx": 160,
+        "frame_name": "frame_0160.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8991361856460571,
+            "type": "unknown",
+            "bbox": [
+              279.6885681152344,
+              104.26085662841797,
+              334.2560729980469,
+              175.31285095214844
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0160.jpg"
+      },
+      {
+        "frame_idx": 161,
+        "frame_name": "frame_0161.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.9191579818725586,
+            "type": "unknown",
+            "bbox": [
+              279.73114013671875,
+              104.63368225097656,
+              334.09808349609375,
+              174.74424743652344
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0161.jpg"
+      },
+      {
+        "frame_idx": 162,
+        "frame_name": "frame_0162.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8720415234565735,
+            "type": "unknown",
+            "bbox": [
+              280.54229736328125,
+              105.23991394042969,
+              334.5208740234375,
+              175.14649963378906
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0162.jpg"
+      },
+      {
+        "frame_idx": 163,
+        "frame_name": "frame_0163.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8593388199806213,
+            "type": "unknown",
+            "bbox": [
+              285.1849365234375,
+              103.73988342285156,
+              339.1499328613281,
+              172.60052490234375
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0163.jpg"
+      },
+      {
+        "frame_idx": 164,
+        "frame_name": "frame_0164.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8950337171554565,
+            "type": "unknown",
+            "bbox": [
+              281.59600830078125,
+              101.13763427734375,
+              335.3470458984375,
+              170.52749633789062
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0164.jpg"
+      },
+      {
+        "frame_idx": 165,
+        "frame_name": "frame_0165.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8713850975036621,
+            "type": "unknown",
+            "bbox": [
+              278.4328918457031,
+              103.19915771484375,
+              332.44964599609375,
+              173.00955200195312
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0165.jpg"
+      },
+      {
+        "frame_idx": 166,
+        "frame_name": "frame_0166.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8506049513816833,
+            "type": "unknown",
+            "bbox": [
+              285.072998046875,
+              101.94062805175781,
+              338.8236389160156,
+              170.7509765625
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0166.jpg"
+      },
+      {
+        "frame_idx": 167,
+        "frame_name": "frame_0167.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8449510335922241,
+            "type": "unknown",
+            "bbox": [
+              282.5317077636719,
+              99.0589828491211,
+              335.3824157714844,
+              168.98605346679688
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0167.jpg"
+      },
+      {
+        "frame_idx": 168,
+        "frame_name": "frame_0168.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8259026408195496,
+            "type": "unknown",
+            "bbox": [
+              283.8551025390625,
+              101.98020935058594,
+              337.5632629394531,
+              171.65631103515625
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0168.jpg"
+      },
+      {
+        "frame_idx": 169,
+        "frame_name": "frame_0169.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8472204208374023,
+            "type": "unknown",
+            "bbox": [
+              282.3414001464844,
+              100.02356719970703,
+              335.7194519042969,
+              170.06309509277344
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0169.jpg"
+      },
+      {
+        "frame_idx": 170,
+        "frame_name": "frame_0170.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8619387149810791,
+            "type": "unknown",
+            "bbox": [
+              281.6357727050781,
+              104.52555084228516,
+              335.3169250488281,
+              174.6709442138672
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0170.jpg"
+      },
+      {
+        "frame_idx": 171,
+        "frame_name": "frame_0171.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.854019045829773,
+            "type": "unknown",
+            "bbox": [
+              281.61328125,
+              103.15007019042969,
+              334.9008483886719,
+              171.849853515625
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0171.jpg"
+      },
+      {
+        "frame_idx": 172,
+        "frame_name": "frame_0172.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8486993312835693,
+            "type": "unknown",
+            "bbox": [
+              283.10369873046875,
+              102.55172729492188,
+              337.3027648925781,
+              171.5771026611328
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0172.jpg"
+      },
+      {
+        "frame_idx": 173,
+        "frame_name": "frame_0173.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.851775050163269,
+            "type": "unknown",
+            "bbox": [
+              281.1115417480469,
+              103.54165649414062,
+              334.7593688964844,
+              172.88914489746094
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0173.jpg"
+      },
+      {
+        "frame_idx": 174,
+        "frame_name": "frame_0174.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8522791266441345,
+            "type": "unknown",
+            "bbox": [
+              281.9320373535156,
+              98.56173706054688,
+              335.4976501464844,
+              168.59100341796875
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0174.jpg"
+      },
+      {
+        "frame_idx": 175,
+        "frame_name": "frame_0175.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8736853003501892,
+            "type": "unknown",
+            "bbox": [
+              281.6615295410156,
+              105.45782470703125,
+              335.7375183105469,
+              174.40264892578125
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0175.jpg"
+      },
+      {
+        "frame_idx": 176,
+        "frame_name": "frame_0176.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8847429156303406,
+            "type": "unknown",
+            "bbox": [
+              281.9740295410156,
+              103.90206909179688,
+              335.88018798828125,
+              173.41282653808594
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0176.jpg"
+      },
+      {
+        "frame_idx": 177,
+        "frame_name": "frame_0177.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8040220141410828,
+            "type": "unknown",
+            "bbox": [
+              274.90350341796875,
+              104.00849151611328,
+              329.8763122558594,
+              171.29763793945312
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0177.jpg"
+      },
+      {
+        "frame_idx": 178,
+        "frame_name": "frame_0178.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8050249218940735,
+            "type": "unknown",
+            "bbox": [
+              287.8229675292969,
+              99.29045104980469,
+              341.4796142578125,
+              169.29150390625
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0178.jpg"
+      },
+      {
+        "frame_idx": 179,
+        "frame_name": "frame_0179.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.7334986925125122,
+            "type": "unknown",
+            "bbox": [
+              292.54083251953125,
+              101.79243469238281,
+              342.7280578613281,
+              172.6039276123047
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0179.jpg"
+      },
+      {
+        "frame_idx": 180,
+        "frame_name": "frame_0180.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8818921446800232,
+            "type": "unknown",
+            "bbox": [
+              285.2016296386719,
+              102.26484680175781,
+              339.350830078125,
+              172.30706787109375
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0180.jpg"
+      },
+      {
+        "frame_idx": 181,
+        "frame_name": "frame_0181.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8636941909790039,
+            "type": "unknown",
+            "bbox": [
+              283.2843322753906,
+              102.72523498535156,
+              337.33953857421875,
+              171.4105987548828
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0181.jpg"
+      },
+      {
+        "frame_idx": 182,
+        "frame_name": "frame_0182.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.9025036692619324,
+            "type": "unknown",
+            "bbox": [
+              281.1184387207031,
+              103.37197875976562,
+              335.1174621582031,
+              172.4252471923828
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0182.jpg"
+      },
+      {
+        "frame_idx": 183,
+        "frame_name": "frame_0183.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8763700723648071,
+            "type": "unknown",
+            "bbox": [
+              281.29998779296875,
+              106.38201141357422,
+              335.1949768066406,
+              175.03675842285156
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0183.jpg"
+      },
+      {
+        "frame_idx": 184,
+        "frame_name": "frame_0184.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8585076332092285,
+            "type": "unknown",
+            "bbox": [
+              283.1722717285156,
+              104.80751037597656,
+              336.98272705078125,
+              174.12094116210938
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0184.jpg"
+      },
+      {
+        "frame_idx": 185,
+        "frame_name": "frame_0185.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8766648769378662,
+            "type": "unknown",
+            "bbox": [
+              281.48944091796875,
+              104.86280059814453,
+              334.67474365234375,
+              173.3712615966797
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0185.jpg"
+      },
+      {
+        "frame_idx": 186,
+        "frame_name": "frame_0186.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8430806398391724,
+            "type": "unknown",
+            "bbox": [
+              280.4744567871094,
+              105.8050537109375,
+              334.27239990234375,
+              176.3144989013672
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0186.jpg"
+      },
+      {
+        "frame_idx": 187,
+        "frame_name": "frame_0187.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8297586441040039,
+            "type": "unknown",
+            "bbox": [
+              281.0856018066406,
+              103.98208618164062,
+              334.65435791015625,
+              173.68177795410156
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0187.jpg"
+      },
+      {
+        "frame_idx": 188,
+        "frame_name": "frame_0188.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8014330863952637,
+            "type": "unknown",
+            "bbox": [
+              280.0372009277344,
+              102.7585678100586,
+              333.439208984375,
+              171.75172424316406
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0188.jpg"
+      },
+      {
+        "frame_idx": 189,
+        "frame_name": "frame_0189.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8161154985427856,
+            "type": "unknown",
+            "bbox": [
+              280.6867980957031,
+              102.95707702636719,
+              334.2947998046875,
+              172.82484436035156
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0189.jpg"
+      },
+      {
+        "frame_idx": 190,
+        "frame_name": "frame_0190.jpg",
+        "faces": [
+          {
+            "label": "U0032",
+            "confidence": 0.8175908923149109,
+            "type": "unknown",
+            "bbox": [
+              285.5472412109375,
+              104.77278137207031,
+              339.41375732421875,
+              173.8080291748047
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0190.jpg"
+      },
+      {
+        "frame_idx": 191,
+        "frame_name": "frame_0191.jpg",
+        "faces": [
+          {
+            "label": "U0033",
+            "confidence": 0.0,
+            "type": "new",
+            "bbox": [
+              275.17529296875,
+              104.24139404296875,
+              327.7594299316406,
+              170.3089141845703
+            ]
+          }
+        ],
+        "annotated_image": "annotated_frames/annotated_0191.jpg"
+      }
+    ],
+    "stats": {
+      "total_frames": 192,
+      "total_faces": 192,
+      "processed_at": "2026-03-05T12:39:31.586881"
+    }
   }
 }

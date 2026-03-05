@@ -7,6 +7,7 @@ import numpy as np
 from insightface.app import FaceAnalysis
 from typing import Optional
 import os
+import config
 
 
 class FaceEmbedder:
@@ -23,7 +24,7 @@ class FaceEmbedder:
             print("Initializing face embedding model...")
             self.app = FaceAnalysis(
                 name='buffalo_l',  # Using buffalo_l model which includes ArcFace
-                providers=['CPUExecutionProvider']  # Use CPU (change to CUDAExecutionProvider for GPU)
+                providers=config.get_onnx_providers()
             )
             self.app.prepare(ctx_id=0, det_size=(640, 640))
             print("✓ Face embedding model initialized")

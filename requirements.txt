@@ -4,4 +4,4 @@ insightface
 numpy
 pillow
 scipy
-onnxruntime
+onnxruntime-gpu

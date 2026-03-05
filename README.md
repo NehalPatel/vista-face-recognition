@@ -25,9 +25,6 @@ python -m venv venv
 
 # Activate virtual environment
 .\venv\Scripts\Activate.ps1
-
-# Or use the provided script
-.\activate.ps1
 ```
 
 **Windows (Command Prompt):**
@@ -37,9 +34,6 @@ python -m venv venv
 
 # Activate virtual environment
 venv\Scripts\activate.bat
-
-# Or use the provided script
-activate.bat
 ```
 
 **Linux/Mac:**
@@ -68,15 +62,11 @@ pip install -r requirements.txt
 
 **Windows (PowerShell):**
 ```powershell
-.\activate.ps1
-# or
 .\venv\Scripts\Activate.ps1
 ```
 
 **Windows (Command Prompt):**
 ```cmd
-activate.bat
-# or
 venv\Scripts\activate.bat
 ```
 
@@ -221,4 +211,4 @@ This will:
 
 - First run will download InsightFace models (~100MB)
 - Processing time depends on video length and number of faces
-- GPU support: Change `CPUExecutionProvider` to `CUDAExecutionProvider` in detector/embedder modules
+- GPU support: Uses `onnxruntime-gpu`; CUDA is auto-detected (falls back to CPU if unavailable)

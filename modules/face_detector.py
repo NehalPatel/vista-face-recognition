@@ -6,6 +6,7 @@ import cv2
 import numpy as np
 from insightface.app import FaceAnalysis
 from typing import List, Dict, Optional, Tuple
+import config
 
 
 class FaceDetector:
@@ -28,7 +29,7 @@ class FaceDetector:
             print("Initializing face detection model...")
             self.app = FaceAnalysis(
                 name='buffalo_l',  # Using buffalo_l model which includes RetinaFace
-                providers=['CPUExecutionProvider']  # Use CPU (change to CUDAExecutionProvider for GPU)
+                providers=config.get_onnx_providers()
             )
             self.app.prepare(ctx_id=0, det_size=(640, 640))
             print("✓ Face detection model initialized")
